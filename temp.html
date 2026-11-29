@@ -4,7 +4,17 @@
         <link href="ind.css" type="text/css" rel="stylesheet">
         <title>SURPRISE!</title>
     </head>
-    <body onload="alert('SURPRISE!')">
+    <body>
+        <dialog id="msg" style="font-size: 2rem; text-align: center; padding: 2rem;">
+            <p>SURPRISE!</p>
+            <button onclick="this.closest('dialog').close()">OK</button>
+        </dialog>
+
+        <script>
+        document.getElementById('msg').showModal();
+        </script>
+
+
         <h1 class="abssubtitle">Happy Birthday Twin!</h1>
 
         <img src="Pic.png" alt="Picture">
@@ -13,7 +23,7 @@
 
         <p>This is a simple website that I made for you cuz ik for a fact nobody else doing ts. Anyways what I have to say to you is in the letter I wrote that is with Prakriti for wtv reason. Anyways I hope u have fun and a great year ahead!</p>
 
-        <p>Also ik ts is a bit late but it dont rlly matter. Also I wrote ts rn while in a call with u.</p>
+        <p>Also ik ts is a bit late but it dont rlly matter. Also I wrote ts rn while in a call with u cuz why tf not.</p>
 
         <center><button onclick="alert('Happy Birthday Twin!')" align>Click Me!</button></center>
     </body>
