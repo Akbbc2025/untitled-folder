@@ -89,3 +89,8 @@ nav a {
 nav a:visited {
     color:#D4AF37;
 }
+  .but {
+    font-family:'Adore', cursive;
+    padding: 32px 32px; 
+    font-size: 50px;    
+  }
